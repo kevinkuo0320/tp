@@ -25,3 +25,5 @@ src/test/data/ArchiveFilesTest
 docs/_site/
 src/test/data/ExcelFileTest/~$successful_tp.xlsx
 src/test/data/ExcelFileTest/successful_tp.xlsx
+config.bat
+node_modules
